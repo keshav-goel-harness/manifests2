@@ -1,0 +1,24 @@
+service:
+  name: service-remote-template
+  identifier: service_remote_template
+  orgIdentifier: default
+  projectIdentifier: Keshav_Test_Project
+  serviceDefinition:
+    spec:
+      manifests:
+        - manifest:
+            identifier: m1
+            type: K8sManifest
+            spec:
+              store:
+                type: Github
+                spec:
+                  connectorRef: ghFD_Manifests_123
+                  gitFetchType: Branch
+                  paths:
+                    - k8s/manifest/nginx
+                  branch: main
+              skipResourceVersioning: false
+              enableDeclarativeRollback: false
+              optionalValuesYaml: false
+    type: Kubernetes

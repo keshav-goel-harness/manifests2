@@ -1,0 +1,2 @@
+responseText: "Hi"
+name: <+stage.variables.resourceNamePrefix>
