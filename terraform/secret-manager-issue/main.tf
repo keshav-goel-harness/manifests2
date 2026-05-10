@@ -17,7 +17,7 @@ provider "aws" {
 }
 
 provider "harness" {
-  endpoint         = "http://host.docker.internal:7457"
+  endpoint         = "http://host.docker.internal:7457/gateway"
   account_id       = var.harness_account_id
   platform_api_key = var.harness_api_key
 }
